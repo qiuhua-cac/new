@@ -5491,11 +5491,21 @@
         "name": "C"
       }
     ],
-    "updatedAt": 1796011352621,
+    "updatedAt": 1795783637830,
     "device": "pc"
   },
   "history": {
-    "list": [],
+    "list": [
+      "naac",
+      "曝气器",
+      "出水流量",
+      "鼓风机",
+      "活性炭罐",
+      "sv30",
+      "有限空间作业",
+      "如果系统",
+      "srt"
+    ],
     "updatedAt": 0,
     "device": "pc"
   },
@@ -7377,7 +7387,7 @@
     "device": "pc"
   },
   "practiceEdit": {
-    "updatedAt": 1796011352622,
+    "updatedAt": 1795783637831,
     "device": "pc",
     "发现有人硫化氢中毒晕倒在有限空间内，施救者应": {
       "customQuestion": "发现有人硫化氢中毒晕倒在有限空间内，施救者应",
