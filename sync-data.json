@@ -5540,8 +5540,8 @@
         "name": "C"
       }
     ],
-    "updatedAt": 1796141109287,
-    "device": "mobile"
+    "updatedAt": 1796141109431,
+    "device": "pc"
   },
   "history": {
     "list": [
@@ -7450,7 +7450,7 @@
     "device": "pc"
   },
   "practiceEdit": {
-    "updatedAt": 1796140644220,
+    "updatedAt": 1796141109436,
     "device": "pc",
     "发现有人硫化氢中毒晕倒在有限空间内，施救者应": {
       "customQuestion": "发现有人硫化氢中毒晕倒在有限空间内，施救者应",
